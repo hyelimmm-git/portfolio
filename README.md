@@ -1,2 +1,3 @@
-# portfolio
-portfolios for data analyst
+# 기초프로젝트
+서울시 부동산 실거래 데이터 분석 후
+고객별 맞춤 추천 시나리오 프로젝트
